@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="VEYORA — contemporary fashion for everyone. Explore men's and women's styles.">
+<meta name="theme-color" content="#111111">
+<title>VEYORA | Fashion for Everyone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#" aria-label="VEYORA home">VEYORA<span>.</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#men">Men</a><a href="#women">Women</a><a href="#about">Our Story</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="header-cta" href="#collections">Explore <span>↗</span></a>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">THE EVERYDAY EDIT · 2026</p>
+    <h1>Style that<br><em>speaks.</em></h1>
+    <p class="hero-sub">Thoughtful everyday fashion for every version of you.</p>
+    <a class="button button-light" href="#collections">Discover the collection <span>→</span></a>
+    <p class="hero-note">MEN · WOMEN · EVERYDAY ESSENTIALS</p>
+  </div>
+  <div class="hero-image" role="img" aria-label="Fashion editorial featuring modern everyday outfits">
+    <div class="hero-image-label">NEW SEASON<br><strong>NEW PERSPECTIVE</strong></div>
+  </div>
+</section>
+
+<section class="intro" id="collections">
+  <p class="eyebrow">CURATED FOR YOU</p>
+  <h2>Find your <em>everyday look.</em></h2>
+  <p>Explore versatile styles, selected to make getting dressed feel effortless.</p>
+</section>
+
+<section class="category-grid">
+  <a class="category-card men-card" id="men" href="#products" data-filter-link="Men">
+    <div><span>01 / COLLECTION</span><h3>For him</h3><b>Explore men's style ↗</b></div>
+  </a>
+  <a class="category-card women-card" id="women" href="#products" data-filter-link="Women">
+    <div><span>02 / COLLECTION</span><h3>For her</h3><b>Explore women's style ↗</b></div>
+  </a>
+</section>
+
+<section class="products-section" id="products">
+  <div class="section-heading">
+    <div><p class="eyebrow">THE VEYORA EDIT</p><h2>Featured <em>looks.</em></h2></div>
+    <div class="filters" aria-label="Filter products">
+      <button class="filter active" data-filter="All">All</button>
+      <button class="filter" data-filter="Men">Men</button>
+      <button class="filter" data-filter="Women">Women</button>
+    </div>
+  </div>
+  <div class="product-grid" id="productGrid"></div>
+  <p class="sample-note">Product cards and prices shown are sample placeholders. Final products, availability and prices will be confirmed with the supplier before launch.</p>
+</section>
+
+<section class="manifesto" id="about">
+  <p class="eyebrow">A LITTLE ABOUT US</p>
+  <h2>Wear what feels<br><em>like you.</em></h2>
+  <p>VEYORA is being built around expressive, easy-to-wear fashion for men and women. We're starting small, choosing thoughtfully, and growing one great find at a time.</p>
+</section>
+
+<section class="contact-section" id="contact">
+  <div><p class="eyebrow">LET'S CONNECT</p><h2>Need a little<br><em>style advice?</em></h2></div>
+  <div class="contact-copy">
+    <p>Message us for product enquiries, sizing questions and collection updates.</p>
+    <a class="button button-dark" id="whatsappLink" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+    <small>WhatsApp number is a placeholder. Replace it before publishing.</small>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="brand footer-brand" href="#">VEYORA<span>.</span></a>
+  <p>Fashion for everyone.</p>
+  <p class="footer-small">© <span id="year"></span> VEYORA. All rights reserved.</p>
+  <p class="footer-small">Catalogue preview only · Online checkout is not enabled.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
